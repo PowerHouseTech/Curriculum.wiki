@@ -1,18 +1,18 @@
 Curriculum Outline
 
 Month 1 (Getting started in a team environment)
-Week 1
+- Week 1
 Learning about a development lifecycle
 Day to Day participation in the development process
 Understanding project plans and timelines
-Week 2
+- Week 2
 Scrum and Agile Development
 Other methods of development
 Collaborative development
-Week 3
+- Week 3
 Using Git and GitHub
 Using other tools
-Week 4
+- Week 4
 Project planning
 Timelines
 Milestones
